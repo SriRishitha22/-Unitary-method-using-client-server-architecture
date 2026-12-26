@@ -1,0 +1,75 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 32px 16px;
+    font-family: Arial, sans-serif;
+    background: #eef3f9;
+    color: #172033;
+}
+.container {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(20, 40, 80, .10);
+}
+header { text-align: center; }
+.eyebrow { color: #4267a9; font-size: 11px; font-weight: bold; letter-spacing: 1.2px; }
+h1 { margin: 10px 0; color: #174ea6; font-size: 29px; }
+.subtitle { color: #657187; line-height: 1.5; }
+.formula {
+    margin: 24px 0;
+    padding: 15px;
+    border-radius: 10px;
+    background: #edf4ff;
+    color: #174ea6;
+    text-align: center;
+}
+.formula p { margin: 8px 0 0; }
+label { display: block; margin: 16px 0 7px; font-weight: bold; }
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd4e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+input:focus { outline: 2px solid #9bbcf5; border-color: #3974d6; }
+button {
+    border: 0;
+    border-radius: 8px;
+    padding: 13px 18px;
+    background: #174ea6;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#calculateButton { width: 100%; margin-top: 22px; }
+button:hover { background: #103b80; }
+button:disabled { opacity: .65; cursor: wait; }
+.message { min-height: 22px; margin-top: 14px; text-align: center; color: #b42318; }
+.result-card {
+    padding: 20px;
+    margin-top: 8px;
+    border-radius: 10px;
+    background: #e9f8ef;
+    color: #176b38;
+    text-align: center;
+}
+.result-card span { display: block; font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+.result-card strong { display: block; margin: 8px 0; font-size: 32px; }
+.result-card p { margin: 0; font-size: 13px; }
+.history-section { margin-top: 32px; }
+.history-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h2 { font-size: 19px; }
+.secondary-button { padding: 10px 12px; font-size: 12px; background: #52647d; }
+.history-item { padding: 12px 4px; border-bottom: 1px solid #e5eaf1; font-size: 14px; }
+.history-item small { display: block; margin-top: 5px; color: #758197; }
+.empty { color: #758197; font-size: 14px; }
+footer { margin-top: 30px; color: #8792a4; text-align: center; font-size: 12px; }
+@media (max-width: 520px) {
+    .container { padding: 22px 18px; }
+    .history-heading { align-items: flex-start; flex-direction: column; }
+}

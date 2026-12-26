@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unitary Method Calculator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <p class="eyebrow">CLIENT–SERVER MATHEMATICAL APPLICATION</p>
+            <h1>Unitary Method Calculator</h1>
+            <p class="subtitle">Find the price of one unit from the total quantity and price.</p>
+        </header>
+
+        <section class="formula">
+            <strong>Formula</strong>
+            <p>Price per unit = Total Price ÷ Total Quantity</p>
+        </section>
+
+        <form id="calculatorForm">
+            <label for="quantity">Total quantity</label>
+            <input id="quantity" name="quantity" type="number"
+                   min="0.000001" step="any" placeholder="e.g. 5" required>
+
+            <label for="total_price">Total price (Rs.)</label>
+            <input id="total_price" name="total_price" type="number"
+                   min="0" step="any" placeholder="e.g. 50" required>
+
+            <button type="submit" id="calculateButton">Calculate</button>
+        </form>
+
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+        <section id="resultCard" class="result-card" hidden>
+            <span>PRICE PER UNIT</span>
+            <strong id="unitPrice">Rs. 0.00</strong>
+            <p id="calculationDetails"></p>
+        </section>
+
+        <section class="history-section">
+            <div class="history-heading">
+                <h2>Calculation history</h2>
+                <button type="button" id="historyButton" class="secondary-button">Refresh history</button>
+            </div>
+            <div id="history" class="history-list">
+                <p class="empty">Click “Refresh history” to view saved calculations.</p>
+            </div>
+        </section>
+
+        <footer>Built with HTML, CSS, JavaScript, Python Flask and SQLite</footer>
+    </main>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
